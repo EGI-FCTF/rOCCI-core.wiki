@@ -6,7 +6,7 @@ rOCCI-core
 ### Prerequisites
 #### RHEL-based systems (yum/RPM)
 ~~~
-yum install -y rubygems make gcc libxml2-devel libxslt-devel oniguruma-devel
+yum install -y ruby ruby-devel rubygems make gcc libxml2-devel libxslt-devel oniguruma-devel
 ~~~
 
 ### Installation
