@@ -10,6 +10,7 @@ gem install occi-core
 
 ### Usage
 ~~~
+require 'rubygems'
 require 'occi-core'
 ~~~
 
