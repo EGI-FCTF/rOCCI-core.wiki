@@ -4,7 +4,10 @@ rOCCI-core
 ## Basics
 
 ### Prerequisites
-#### RHEL-based systems (yum/RPM)
+#### Debian-based distributions (apt/deb)
+~~~
+~~~
+#### RHEL-based distributions (yum/RPM)
 ~~~
 yum install -y ruby ruby-devel rubygems make gcc libxml2-devel libxslt-devel oniguruma-devel
 ~~~
