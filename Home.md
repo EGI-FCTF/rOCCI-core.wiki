@@ -2,6 +2,13 @@ rOCCI-core
 ----------
 
 ## Basics
+
+### Prerequisites
+#### RHEL-based systems (yum/RPM)
+~~~
+yum install -y rubygems make gcc libxml2-devel libxslt-devel oniguruma-devel
+~~~
+
 ### Installation
 ~~~
 gem install rake
