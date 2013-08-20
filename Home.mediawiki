@@ -1,7 +1,7 @@
 ''rOCCI-core'' is a ruby-based implementation of the [http://occi-wg.org/about/specification/ OCCI (Open Cloud Computing Interface) standard], currently released in '''version&nbsp;1.1'''. ''rOCCI-core'' implements:
 
 * classes defined by the '''OCCI Core model'''
-* methods for '''rendering''' JSON, plain-text or HTTP header representations of those class' instances
+* methods for '''rendering''' JSON, plain-text or HTTP header representations of those classes' instances
 * methods for basic '''parsing''' of such renderings
 
 Built on top of rOCCI-core are the following products:
