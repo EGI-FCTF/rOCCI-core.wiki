@@ -25,3 +25,5 @@ It is also possible to call the constructor to the <code>Resource</code> class a
 which allows your code to be more generic in working with different resource kinds.
 
 == Links ==
+
+= OCCI Parser =
