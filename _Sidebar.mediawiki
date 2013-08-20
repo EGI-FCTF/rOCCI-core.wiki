@@ -1,6 +1,11 @@
 '''rOCCI-core'''
 * [[Home]]
 * [[Getting rOCCI]]
-* [[Classes]]
+* [[rOCCI-core Parts]]
+** OCCI Classes
+** OCCI Parser
+** OVF/OVA parser
+** Logger
+** Model
 * [[Configuration]]
 * [[Examples]]
