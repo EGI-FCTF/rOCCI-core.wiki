@@ -1,6 +1,11 @@
 '''rOCCI-core'''
+
 [[Home]]
+
 [[Getting rOCCI]]
+
 [[Classes]]
+
 [[Configuration]]
+
 [[Examples]]
