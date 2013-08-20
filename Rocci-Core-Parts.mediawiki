@@ -1,0 +1,27 @@
+= OCCI Classes =
+
+This is an overview. More complex generated documentation for ''rOCCI-core'' classes is available at [http://rubydoc.info/github/gwdg/rOCCI-core/]
+
+== Resources ==
+
+The basic classes to work with are those extending class <code>Occi::Core::Resource</code>, representing basic cloud resources:
+
+* <code>Occi::Infrastructure::Compute</code>
+* <code>Occi::Infrastructure::Network</code>
+* <code>Occi::Infrastructure::Storage</code>
+
+On instantiation&mdash;or, in most cases, later along the way&mdash;they can be augmented with the following properties:
+
+* <code>(kind=self.kind, mixins=[], attributes={}, actions=[], links=[], location=nil)</code>
+
+The easiest way to instantiate a <code>Resource</code> class to call its constructor, for instance for <code>Compute</code>:
+
+ Occi::Infrastructure::Compute.new
+
+It is also possible to call the constructor to the <code>Resource</code> class and pass <code>kind</code> as an argument:
+
+ Occi::Core::Resource.new "http://schemas.ogf.org/occi/infrastructure#compute"
+
+which allows your code to be more generic in working with different resource kinds.
+
+== Links ==
