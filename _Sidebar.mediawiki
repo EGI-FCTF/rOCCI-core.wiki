@@ -2,8 +2,8 @@
 * [[Home]]
 * [[Getting rOCCI]]
 * [[rOCCI-core Parts]]
-** OCCI Classes
-** OCCI Parser
+** [[https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#occi-classes OCCI Classes]]
+** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#occi-parser OCCI Parser]
 ** OVF/OVA parser
 ** Logger
 ** Model
