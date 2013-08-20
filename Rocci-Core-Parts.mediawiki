@@ -27,3 +27,9 @@ which allows your code to be more generic in working with different resource kin
 == Links ==
 
 = OCCI Parser =
+
+= OVF/OVA parser =
+
+= Logger =
+
+= Model =
