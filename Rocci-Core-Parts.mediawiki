@@ -37,7 +37,7 @@ Currently the following mixin templates are available:
 * <code>Occi::Infrastructure::Resource_tpl.mixin</code>
 * <code>Occi::Infrastructure::Os_tpl.mixin</code>
 
-Mixin templates can be applied to classes on instantiation. A minimalistic example to instantiate an (otherwise empty) <code>Compute</code> class and add a mixin with template <code>Os_tpl</code> could be put together aso follows:
+Mixin templates can be applied to classes on instantiation. A minimalistic example to instantiate an (otherwise empty) <code>Compute</code> class and add a mixin with template <code>Os_tpl</code> could be put together as follows:
 
  Occi::Core::Resource.new("http://schemas.ogf.org/occi/infrastructure#compute", [Occi::Infrastructure::Os_tpl.mixin], {}, [], [], nil)
 
