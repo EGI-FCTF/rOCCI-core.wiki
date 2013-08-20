@@ -13,10 +13,9 @@ Certain packages need to be present in your system for the gem and its dependenc
 
 == Installation ==
 
-gem install rake
-gem install occi-core
+ gem install rake
+ gem install occi-core
 
 == Usage ==
 
-require 'occi-core'
-
+ require 'occi-core'
