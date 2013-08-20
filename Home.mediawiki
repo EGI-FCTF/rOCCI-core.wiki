@@ -3,6 +3,7 @@
 * classes defined by the '''OCCI Core model''' and methods for manipulating them
 * methods for '''rendering''' JSON, plain-text or HTTP header representations of those classes' instances
 * methods for basic '''parsing''' of such renderings
+* methods for '''validation''' of OCCI requests with respect to known models on client-side
 
 Built on top of rOCCI-core are the following products:
 * [https://github.com/gwdg/rOCCI-api rOCCI-api], implementing transport functions for rendered (r)OCCI queries
