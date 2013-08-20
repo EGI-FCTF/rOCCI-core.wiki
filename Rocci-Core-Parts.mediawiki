@@ -10,21 +10,41 @@ The basic classes to work with are those extending class <code>Occi::Core::Resou
 * <code>Occi::Infrastructure::Network</code>
 * <code>Occi::Infrastructure::Storage</code>
 
-On instantiation&mdash;or, in most cases, later along the way&mdash;they can be augmented with the following properties:
-
+On instantiation they can be augmented with the following properties. Most of the properties can also be set later along the way:
 * <code>(kind=self.kind, mixins=[], attributes={}, actions=[], links=[], location=nil)</code>
 
-The easiest way to instantiate a <code>Resource</code> class to call its constructor, for instance for <code>Compute</code>:
+The easiest way to instantiate a <code>Resource</code> is to call its constructor, for instance for <code>Compute</code>:
 
  Occi::Infrastructure::Compute.new
 
-It is also possible to call the constructor to the <code>Resource</code> class and pass <code>kind</code> as an argument:
+It is also possible to call the constructor to the parent <code>Resource</code> class and pass <code>kind</code> as an argument:
 
  Occi::Core::Resource.new "http://schemas.ogf.org/occi/infrastructure#compute"
 
 which allows your code to be more generic in working with different resource kinds.
 
 == Links ==
+
+Links&mdash;descendants of class <code>Occi::Core::Link</code>&mdash;constitute relationships between resource instances. There are, essentially, two kinds of links:
+* <code>Occi::Infrastructure::Storagelink</code>
+* <code>Occi::Infrastructure::Networkinterface</code>
+
+'''TODO:''' How to instantiate a storage link
+
+== Mixins ==
+
+Currently the following mixin templates are available:
+* <code>Occi::Infrastructure::Resource_tpl.mixin</code>
+* <code>Occi::Infrastructure::Os_tpl.mixin</code>
+
+Mixin templates can be applied to classes on instantiation. A minimalistic example to instantiate an (otherwise empty) <code>Compute</code> class and add a mixin with template <code>Os_tpl</code> could be put together aso follows:
+
+ Occi::Core::Resource.new("http://schemas.ogf.org/occi/infrastructure#compute", [Occi::Infrastructure::Os_tpl.mixin], {}, [], [], nil)
+
+The mixin can also be applied to an existing instance with the following:
+
+ comp=Occi::Infrastructure::Compute.new
+ comp.mixins << Occi::Infrastructure::Os_tpl.mixin
 
 = OCCI Parser =
 
