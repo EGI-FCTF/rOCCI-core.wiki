@@ -9,4 +9,4 @@ Built on top of rOCCI-core are the following products:
 * [https://github.com/gwdg/rOCCI-cli rOCCI-cli], a command-line interface to communicate with OCCI-enabled services using the ''rOCCI-api''
 * [https://github.com/gwdg/rOCCI-server rOCCI-server], a server to interpret OCCI communication, respond to queries and carry out actions on server side.
 
-rOCCI is developed and maintained jointly by [http://www.gwdg.de GWDG] and [http://www.cesnet.cz CESNET].
+''rOCCI-core'' is developed and maintained jointly by [http://www.gwdg.de GWDG] and [http://www.cesnet.cz CESNET].
