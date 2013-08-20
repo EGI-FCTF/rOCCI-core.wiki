@@ -3,5 +3,3 @@
 * classes defined by the '''OCCI Core model'''
 * methods for '''rendering''' JSON, plain-text or HTTP header representations of those class' instances
 * methods for basic '''parsing''' of such renderings
-
-[[Original notes]]
