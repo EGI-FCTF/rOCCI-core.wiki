@@ -2,10 +2,10 @@
 * [[Home]]
 * [[Getting rOCCI]]
 * [[rOCCI-core Parts]]
-** [[https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#occi-classes OCCI Classes]]
+** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#occi-classes OCCI Classes]
 ** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#occi-parser OCCI Parser]
-** OVF/OVA parser
-** Logger
-** Model
+** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#ovfova-parser OVF/OVA parser]
+** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#logger Logger]
+** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#model Model]
 * [[Configuration]]
 * [[Examples]]
