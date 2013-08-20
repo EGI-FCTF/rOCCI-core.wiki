@@ -4,5 +4,3 @@
 * [[Classes]]
 * [[Configuration]]
 * [[Examples]]
-
-[[Original notes]]
