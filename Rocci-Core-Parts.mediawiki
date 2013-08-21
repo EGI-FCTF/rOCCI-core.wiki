@@ -29,13 +29,15 @@ Links&mdash;descendants of class <code>Occi::Core::Link</code>&mdash;constitute 
 * <code>Occi::Infrastructure::Storagelink</code>
 * <code>Occi::Infrastructure::Networkinterface</code>
 
-'''TODO:''' How to instantiate a storage link
+'''TODO:''' ''How to instantiate a storage link''
 
 == Mixins ==
 
-Currently the following mixin templates are available:
+Mixins extend the functionality of vanilla classes. Currently the following mixin templates are available:
 * <code>Occi::Infrastructure::Resource_tpl.mixin</code>
 * <code>Occi::Infrastructure::Os_tpl.mixin</code>
+
+'''TODO:''' ''Short note on purpose for each mixin template above. Possibly also list other planned mixins, if any.''
 
 Mixin templates can be applied to classes on instantiation. A minimalistic example to instantiate an (otherwise empty) <code>Compute</code> class and add a mixin with template <code>Os_tpl</code> could be put together as follows:
 
