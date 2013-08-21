@@ -11,7 +11,8 @@ The basic classes to work with are those extending class <code>Occi::Core::Resou
 * <code>Occi::Infrastructure::Storage</code>
 
 On instantiation they can be augmented with the following properties. Most of the properties can also be set later along the way:
-* <code>(kind=self.kind, mixins=[], attributes={}, actions=[], links=[], location=nil)</code>
+
+ Occi::Core::Resource.new(kind, mixins, attributes, actions, links, location)
 
 The easiest way to instantiate a <code>Resource</code> is to call its constructor, for instance for <code>Compute</code>:
 
