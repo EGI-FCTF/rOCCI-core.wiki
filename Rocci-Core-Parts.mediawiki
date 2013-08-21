@@ -63,7 +63,7 @@ The <code>Occi::Parser</code> supports the following content types:
 
 The parsing operation is carried out by the <code>parse()</code> method whose attributes are as follows:
 
- Occi::Parser.parse(media_type, body, category, entity_type) 
+ Occi::Parser.parse(media_type, body, category, entity_type, header) 
 
 For instance, let us have a message of type <code>text/plain</code>:
 
