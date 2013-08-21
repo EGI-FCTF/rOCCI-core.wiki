@@ -48,7 +48,18 @@ The mixin can also be applied to an existing instance with the following:
  comp=Occi::Infrastructure::Compute.new
  comp.mixins << Occi::Infrastructure::Os_tpl.mixin
 
+== Actions ==
+
+== Rendering ==
+
 = OCCI Parser =
+
+The OCCI parser supports the following content types:
+* <code>text/plain</code> (HTTP body)
+* <code>text/occi</code> (HTTP headers)
+* <code>application/occi+json</code>
+* <code>application/xml</code>
+
 
 = OVF/OVA parser =
 
