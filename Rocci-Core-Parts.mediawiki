@@ -57,7 +57,7 @@ The mixin can also be applied to an existing instance with the following:
 
 The parser processes input in various formats and produces ''rOCCI-core'' collections.
 
-== OCCI messages ==
+== OCCI Messages ==
 
 The <code>Occi::Parser</code> supports the following content types for OCCI-compliant messages:
 * <code>text/plain</code> (HTTP body)
@@ -96,5 +96,23 @@ As with OCCI messages, the parser will return a collection of <code>Resource</co
 '''TODO:''' sum up current status of the OVF/OVA parser (feature-wise).
 
 = Logger =
+
+''rOCCI-core'' provides its own logging facility. To initiate logging, one needs to set the output file (either a regular file or an IO object such as <code>STDERR</code>) and the logging level. The following levels are recognized in an ascending order of severity:
+# <code>Occi::Log::DEBUG</code>
+# <code>Occi::Log::INFO</code>
+# <code>Occi::Log::WARN</code>
+# <code>Occi::Log::ERROR</code>
+# <code>Occi::Log::FATAL</code>
+
+For instance, the following sequence initializes a logger to output messages with level <code>ERROR</code> or higher to <code>STDERR</code>:
+
+ logger = Occi::Log.new STDERR
+ logger.level=Occi::Log::ERROR
+
+&hellip;&nbsp;while the next one initializes another instance of <code>Occi::Log</code> to write highly verbose debugging output to a regular file <code>/tmp/rOCCI_debug.log</code>:
+
+ debuglog = Occi::Log.new "/tmp/rOCCI_debug.log"
+ debuglog.level=Occi::Log::DEBUG
+
 
 = Model =
