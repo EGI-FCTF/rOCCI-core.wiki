@@ -53,9 +53,11 @@ The mixin can also be applied to an existing instance with the following:
 
 == Rendering ==
 
-= OCCI Parser =
+= Parser =
 
-The <code>Occi::Parser</code> supports the following content types:
+== OCCI messages ==
+
+The <code>Occi::Parser</code> supports the following content types for OCCI-compliant messages:
 * <code>text/plain</code> (HTTP body)
 * <code>text/occi</code> (HTTP headers)
 * <code>application/occi+json</code>
@@ -76,11 +78,18 @@ That can be parsed by calling:
 &hellip;&nbsp;returning a collection of <code>Resource</code> objects (in this case holding one object).
 
 
-= OVF/OVA parser =
+== OVF/OVA files ==
 
-The <code>Occi::Parser</code> class in ''rOCCI-core'' also features a parser for [http://en.wikipedia.org/wiki/Open_Virtualization_Format OVF] (Open Virtualization Format) and OVA (Open Virtualization Archive) files.
+The <code>Occi::Parser</code> class in ''rOCCI-core'' also provides for parsing [http://en.wikipedia.org/wiki/Open_Virtualization_Format OVF] (Open Virtualization Format) and OVA (Open Virtualization Archive) files, MIME types
+* <code>application/ovf</code>
+* <code>application/ova</code>
 
-An example OVA file to test the parser is included in ''rOCCI-core''&#39;s codebase at [https://raw.github.com/gwdg/rOCCI-core/master/spec/occi/test.ova]
+An example OVA file to test the parser is included in ''rOCCI-core''&#39;s codebase at [https://raw.github.com/gwdg/rOCCI-core/master/spec/occi/test.ova]. The following example downloads that file and parses it with <code>Occi::Parser.parse()</code> as before:
+
+ ova=open "https://raw.github.com/gwdg/rOCCI-core/master/spec/occi/test.ova"
+ Occi::Parser.parse("application/ova", ova.read)
+
+As with OCCI messages, the parser will return a collection of <code>Resource</code> objects.
 
 '''TODO:''' sum up current status of the parser (feature-wise).
 
