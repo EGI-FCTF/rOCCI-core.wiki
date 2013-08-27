@@ -54,7 +54,7 @@ The mixin can also be applied to an existing instance with the following:
 == Rendering ==
 ''rOCCI-core'' classes provide methods for rendering their contents into messages in various supported formats. Essentially there are the following methods:
 * <code>to_text()</code> to produce a plain-text rendering of the object
-* <code>to_header()</code> to produce a rendering of the object in an HTTP header, stored as a [http://rubygems.org/gems/hashie <code>Hashie::Mash</code>]
+* <code>to_header()</code> to produce a [http://rubygems.org/gems/hashie <code>Hashie::Mash</code>] holding the rendering of the object as an HTTP header
 * <code>to_json()</code> to produce a string holding the rendering of the object in the JSON format
 * <code>as_json()</code> to produce a [http://rubygems.org/gems/hashie <code>Hashie::Mash</code>] holding the rendering of the object in the JSON format
 
