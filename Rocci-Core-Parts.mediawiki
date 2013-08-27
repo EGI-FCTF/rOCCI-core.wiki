@@ -78,6 +78,12 @@ That can be parsed by calling:
 
 = OVF/OVA parser =
 
+The <code>Occi::Parser</code> class in ''rOCCI-core'' also features a parser for [http://en.wikipedia.org/wiki/Open_Virtualization_Format OVF] (Open Virtualization Format) and OVA (Open Virtualization Archive) files.
+
+An example OVA file to test the parser is included in ''rOCCI-core''&#39;s codebase at [https://raw.github.com/gwdg/rOCCI-core/master/spec/occi/test.ova]
+
+'''TODO:''' sum up current status of the parser (feature-wise).
+
 = Logger =
 
 = Model =
