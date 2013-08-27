@@ -52,6 +52,27 @@ The mixin can also be applied to an existing instance with the following:
 == Actions ==
 
 == Rendering ==
+''rOCCI-core'' classes provide methods for rendering their contents into messages in various supported formats. Essentially there are the following methods:
+* <code>to_text()</code> to produce a plain-text rendering of the object
+* <code>to_header()</code> to produce a rendering of the object in an HTTP header 
+* <code>to_json()</code> to produce a string holding the rendering of the object in the JSON format
+* <code>as_json()</code> to produce a [http://rubygems.org/gems/hashie <code>Hashie::Mash</code>] holding the rendering of the object in the JSON format
+
+For instance, a <code>Compute</code> resource can be easily instantiated and then rendered in JSON as a [http://rubygems.org/gems/hashie <code>Hashie::Mash</code>] by calling:
+
+ res = Occi::Infrastructure::Compute.new
+ res.as_json
+
+Similarly, an <code>Action</code>, for instance, can be rendered in an HTTP header by calling:
+
+ act = 
+ act.to_header
+
+'''TODO:''' finish the instantiation of the action
+
+''Note: While there is support for [[Rocci-Core-Parts#ovfova-files|parsing OVF/OVA files]], the reverse operation, i.e. OVF/OVA rendering, is not supported.''
+
+'''TODO:''' Confirm the above is correct
 
 = Parser =
 
