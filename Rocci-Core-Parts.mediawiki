@@ -78,7 +78,7 @@ That can be parsed by calling:
 &hellip;&nbsp;returning a collection of <code>Resource</code> objects (in this case holding one object).
 
 
-== OVF/OVA files ==
+== OVF/OVA Files ==
 
 The <code>Occi::Parser</code> class in ''rOCCI-core'' also provides for parsing [http://en.wikipedia.org/wiki/Open_Virtualization_Format OVF] (Open Virtualization Format) and OVA (Open Virtualization Archive) files, MIME types
 * <code>application/ovf</code>
