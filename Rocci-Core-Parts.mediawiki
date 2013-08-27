@@ -93,7 +93,7 @@ An example OVA file to test the parser is included in ''rOCCI-core''&#39;s codeb
 
 As with OCCI messages, the parser will return a collection of <code>Resource</code> objects.
 
-'''TODO:''' sum up current status of the parser (feature-wise).
+'''TODO:''' sum up current status of the OVF/OVA parser (feature-wise).
 
 = Logger =
 
