@@ -27,8 +27,8 @@ which allows your code to be more generic in working with different resource kin
 == Links ==
 
 Links&mdash;descendants of class <code>Occi::Core::Link</code>&mdash;constitute relationships between resource instances. There are, essentially, two kinds of links:
-* <code>Occi::Infrastructure::Storagelink</code>
-* <code>Occi::Infrastructure::Networkinterface</code>
+* <code>Occi::Infrastructure::Storagelink</code> connecting ''Compute'' with ''Storage'' resources
+* <code>Occi::Infrastructure::Networkinterface</code> connecting ''Compute'' with ''Network''
 
 '''TODO:''' ''How to instantiate a links''
 
