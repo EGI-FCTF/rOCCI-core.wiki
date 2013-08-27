@@ -97,7 +97,7 @@ As with OCCI messages, the parser will return a collection of <code>Resource</co
 
 = Logger =
 
-''rOCCI-core'' provides its own logging facility. To initiate logging, one needs to initialize a logger instance with the desired output file (either a regular file or an I/O object such as <code>STDOUT</code> or <code>STDERR</code>) and the logging level. The following levels are recognized in an ascending order of severity:
+''rOCCI-core'' provides its own logging facility. To initiate logging, one needs to initialize a logger (<code>Occi::Log</code>) instance with the desired output file (either a regular file or an I/O object such as <code>STDOUT</code> or <code>STDERR</code>) and the logging level. The following levels are recognized in an ascending order of severity:
 # <code>Occi::Log::DEBUG</code>
 # <code>Occi::Log::INFO</code>
 # <code>Occi::Log::WARN</code>
