@@ -51,6 +51,29 @@ The mixin can also be applied to an existing instance with the following:
 
 == Actions ==
 
+Actions (instances of class <code>Occi::Core::Action</code>) are operations (to be) performed with respect to resource objects. Different actions are supported for different kinds of resources. The following actions are defined:
+
+* '''<code>Compute</code>'''
+** <code>start, stop, restart, suspend</code>
+* '''<code>Storage</code>'''
+** <code>online, offline, backup, snapshot, resize</code>
+* '''<code>Network</code>'''
+** <code>up, down</code>
+* '''<code>Storagelink</code>'''
+** <code>online, offline</code>
+* '''<code>Networkinterface</code>'''
+** <code>up, down</code>
+
+Actions are governed by attributes specific to each action. For instance the <code>restart</code> action is controlled with:
+
+ restart.attributes['method'] = {:mutable => true,
+                                 :pattern => 'graceful|warm|cold',
+                                 :default => 'cold'}
+
+'''TODO:''' Rendering
+
+'''TODO:''' Make this section say something meaningful.
+
 == Rendering ==
 ''rOCCI-core'' classes provide methods for rendering their contents into messages in various supported formats. Essentially there are the following methods:
 * <code>to_text()</code> to produce a plain-text rendering of the object
