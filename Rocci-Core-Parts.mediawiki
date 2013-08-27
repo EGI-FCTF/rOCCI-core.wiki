@@ -55,6 +55,8 @@ The mixin can also be applied to an existing instance with the following:
 
 = Parser =
 
+The parser processes input in various formats and produces ''rOCCI-core'' collections.
+
 == OCCI messages ==
 
 The <code>Occi::Parser</code> supports the following content types for OCCI-compliant messages:
