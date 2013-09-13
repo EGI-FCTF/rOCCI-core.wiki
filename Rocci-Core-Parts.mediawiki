@@ -30,7 +30,7 @@ Links&mdash;descendants of class <code>Occi::Core::Link</code>&mdash;constitute 
 * <code>Occi::Infrastructure::Storagelink</code> connecting ''Compute'' with ''Storage'' resources
 * <code>Occi::Infrastructure::Networkinterface</code> connecting ''Compute'' with ''Network''
 
-'''TODO:''' ''How to instantiate a links''
+'''TODO:''' ''How to instantiate a link''
 
 == Mixins ==
 
