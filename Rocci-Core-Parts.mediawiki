@@ -160,3 +160,8 @@ For instance, the following sequence initializes a logger to output messages wit
 
 
 = Model =
+
+An OCCI model reflects the capabilities of a given resource. It is used for local discovery and validation of desired actions.
+
+In normal conditions, an instance of a model is created by querying am actual resource provider. For testing, an instance of a model can be set up manually.
+
