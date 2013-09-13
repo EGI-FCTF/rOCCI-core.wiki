@@ -171,4 +171,4 @@ In normal conditions, an instance of <code>Occi::Model</code> is created by quer
 
 Then, for instance, to list <code>compute</code> categories:
 
-model.get_by_id "http://schemas.ogf.org/occi/infrastructure#compute"
+ model.get_by_id "http://schemas.ogf.org/occi/infrastructure#compute"
