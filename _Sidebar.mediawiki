@@ -1,4 +1,4 @@
-<font size="+2">The rOCCI Framework</font>
+<font size="+2"><B>The rOCCI Framework</B></font>
 
 '''rOCCI-core'''
 * [[Home]]
@@ -12,4 +12,4 @@
 * [[Examples]]
 
 '''rOCCI-server'''
-* [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide] Admin Guide
+* [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide Admin Guide]
