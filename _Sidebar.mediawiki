@@ -13,3 +13,6 @@
 
 '''rOCCI-server'''
 * [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide Admin Guide]
+
+'''rOCCI-cli'''
+* [https://github.com/EGI-FCTF/rOCCI-cli/wiki/rOCCI-cli-Home README (old)]
