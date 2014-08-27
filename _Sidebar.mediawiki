@@ -13,6 +13,11 @@
 
 '''rOCCI-server'''
 * [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide Admin Guide]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Introduction Introduction]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Installation_and_Configuration Installation and Configuration]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Maintenance Maintenance]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Testing Testing]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Troubleshooting Troubleshooting]
 
 '''rOCCI-cli'''
 * [https://github.com/EGI-FCTF/rOCCI-cli/wiki/rOCCI-cli-Home README (old)]
