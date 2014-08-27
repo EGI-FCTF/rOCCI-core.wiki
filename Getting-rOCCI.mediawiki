@@ -1,4 +1,4 @@
-= Installing Prerequisites =
+= Prerequisites =
 
 '''Important note: since''' rOCCI-core v.&nbsp;4.1 '''ruby versions''' &lt;&nbsp;1.9 '''are no longer supported. Be sure your distribution provides a sufficiently hig version of ruby, or upgrade ruby manually.'''
 
@@ -22,6 +22,6 @@ Certain packages need to be present in your system for the <code>occi-core</code
 
  require 'occi-core'
 
-= Installing as packages =
+= Installing as Packages =
 
 Packages for Fedora/Scienfific Linux, and for Debian-based distributions are available from the EGI App DB, separately for [https://appdb.egi.eu/store/software/rocci.cli rOCCI-cli] and [https://appdb.egi.eu/store/software/rocci.server rOCCI-server]. rOCCI packages are also gradually becoming available from base distribution repositories (Fedora, EPEL).
