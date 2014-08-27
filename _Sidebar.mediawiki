@@ -16,3 +16,6 @@
 
 '''rOCCI-cli'''
 * [https://github.com/EGI-FCTF/rOCCI-cli/wiki/rOCCI-cli-Home README (old)]
+
+'''rOCCI-api'''
+* [https://github.com/EGI-FCTF/rOCCI-api GitHub repo]
