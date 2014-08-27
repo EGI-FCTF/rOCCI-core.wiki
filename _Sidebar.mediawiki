@@ -1,5 +1,13 @@
 '''''The rOCCI Framework'''''
 
+'''rOCCI-server'''
+* [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide Admin Guide]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Introduction Introduction]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Installation_and_Configuration Installation and Configuration]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Maintenance Maintenance]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Testing Testing]
+** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Troubleshooting Troubleshooting]
+
 '''rOCCI-core'''
 * [https://github.com/EGI-FCTF/rOCCI-core/wiki/Home Home]
 * [https://github.com/EGI-FCTF/rOCCI-core/wiki/Getting-rOCCI Getting rOCCI]
@@ -10,14 +18,6 @@
 ** [https://github.com/EGI-FCTF/rOCCI-core/wiki/Rocci-Core-Parts#model Model]
 * [https://github.com/EGI-FCTF/rOCCI-core/wiki/Configuration Configuration]
 * [[Examples]]
-
-'''rOCCI-server'''
-* [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide Admin Guide]
-** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Introduction Introduction]
-** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Installation_and_Configuration Installation and Configuration]
-** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Maintenance Maintenance]
-** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Testing Testing]
-** [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide#Troubleshooting Troubleshooting]
 
 '''rOCCI-cli'''
 * [https://github.com/EGI-FCTF/rOCCI-cli/wiki/rOCCI-cli-Home README (old)]
