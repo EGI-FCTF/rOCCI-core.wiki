@@ -1,10 +1,15 @@
+<font size="+2">The rOCCI Framework</font>
+
 '''rOCCI-core'''
 * [[Home]]
 * [[Getting rOCCI]]
 * [[rOCCI-core Parts]]
-** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#occi-classes OCCI Classes]
-** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#parser Parser]
-** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#logger Logger]
-** [https://github.com/gwdg/rOCCI-core/wiki/Rocci-Core-Parts#model Model]
+** [https://github.com/EGI-FCTF/rOCCI-core/wiki/Rocci-Core-Parts#occi-classes OCCI Classes]
+** [https://github.com/EGI-FCTF/rOCCI-core/wiki/Rocci-Core-Parts#parser Parser]
+** [https://github.com/EGI-FCTF/rOCCI-core/wiki/Rocci-Core-Parts#logger Logger]
+** [https://github.com/EGI-FCTF/rOCCI-core/wiki/Rocci-Core-Parts#model Model]
 * [[Configuration]]
 * [[Examples]]
+
+'''rOCCI-server'''
+* [https://github.com/EGI-FCTF/rOCCI-server/wiki/rOCCI-Server-Admin-Guide] Admin Guide
