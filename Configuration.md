@@ -1,1 +1,0 @@
-The behavior of ''rOCCI-core'' is governed in some respect &ndash; namely where a code change introduced a possibility of backward-incompatible behavior &ndash; by the contents of the configuration file <code>occi.yml</code>
